@@ -1,0 +1,8 @@
+{
+  "postal_code": "77100",
+  "default_store_id": "auto",
+  "default_diet": "omnivore",
+  "default_people": 2,
+  "cache_ttl_minutes": 30,
+  "language": "fr"
+}
